@@ -1,2 +1,2 @@
 console.log("config.js")
-console.logg("version 1")
+console.logg("version 2")
